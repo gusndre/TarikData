@@ -7,8 +7,9 @@
     "password_sha256": ""
   },
   "version": {
-    "latest": "3.0.0",
-    "minimum": "3.0.0",
-    "update_url": ""
+    "latest": "2026.1.0",
+    "minimum": "2026.1.0",
+    "update_url": "",
+    "installer_url": ""
   }
 }

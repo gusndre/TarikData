@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "access": {
-    "status": "off",
+    "status": "on",
     "maintenance_message": "TarikData sedang dalam pemeliharaan. Silakan coba lagi nanti.",
-    "password_salt": "",
-    "password_sha256": ""
+    "password_salt": "oUq+QenmssWmmK+3I8JkUg==",
+    "password_sha256": "01ab0788a2887182a39866094b1c4623f3716b8bcdc1f2ceb1d56f6eb2f13813"
   },
   "version": {
     "latest": "2026.1.0",

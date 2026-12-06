@@ -3,13 +3,13 @@
   "access": {
     "status": "on",
     "maintenance_message": "TarikData sedang dalam pemeliharaan. Silakan coba lagi nanti.",
-    "password_salt": "oUq+QenmssWmmK+3I8JkUg==",
-    "password_sha256": "01ab0788a2887182a39866094b1c4623f3716b8bcdc1f2ceb1d56f6eb2f13813"
+    "password_salt": "4802c21297d4ec924a863cb2a9535d26",
+    "password_sha256": "e7eb4aa85227ffb7a31fe6a3b6bb3be0fa317a77fa3b356be643cca820a185f3"
   },
   "version": {
     "latest": "2026.1.0",
     "minimum": "2026.1.0",
-    "update_url": "",
-    "installer_url": ""
+    "update_url": "https://raw.githubusercontent.com/gusndre/TarikData/refs/heads/main/tarikdata_update_2026.1.0.zip",
+    "installer_url": "https://raw.githubusercontent.com/gusndre/TarikData/refs/heads/main/TarikData_Setup_2026.1.0.exe"
   }
 }

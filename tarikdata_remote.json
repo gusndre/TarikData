@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "access": {
+    "status": "off",
+    "maintenance_message": "TarikData sedang dalam pemeliharaan. Silakan coba lagi nanti.",
+    "password_salt": "",
+    "password_sha256": ""
+  },
+  "version": {
+    "latest": "3.0.0",
+    "minimum": "3.0.0",
+    "update_url": ""
+  }
+}
